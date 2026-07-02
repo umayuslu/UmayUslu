@@ -1,4 +1,4 @@
-# Hi, I'm Umay 👋
+# Hi, I'm Umay 
 
 🎓 Computer Engineering Student
 
@@ -10,9 +10,9 @@
 - Telecommunications
 - Backend Development
 
-🌱 Currently learning:
+ Currently learning:
 - Python
 - Machine Learning
 - Network Technologies
 
-📫 Connect with me on LinkedIn
+ Connect with me on LinkedIn
