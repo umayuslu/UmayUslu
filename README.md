@@ -4,15 +4,15 @@
 
 📍 Ankara, Türkiye
 
-💻 Interested in:
+  Interested in:
 - Artificial Intelligence
 - Networking
 - Telecommunications
 - Backend Development
 
- Currently learning:
+  Currently learning:
 - Python
 - Machine Learning
 - Network Technologies
 
- Connect with me on LinkedIn
+  Connect with me on LinkedIn
