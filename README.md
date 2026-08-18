@@ -1,21 +1,18 @@
 # Hi, I'm Umay 
 
-🎓 Computer Engineering Student
+Computer Engineering Student
 
-📍 Ankara, Türkiye
+ Ankara, Türkiye
+ 
+    Interested in:
+    - Artificial Intelligence
+    - Networking
+    - Telecommunications
+    - Backend Development
 
-  
-Interested in:
-- Artificial Intelligence
-- Networking
-- Telecommunications
-- Backend Development
-
-
-Currently learning:
-- Python
-- Machine Learning
-- Network Technologies
-
+    Currently learning:
+    - Python
+    - Machine Learning
+    - Network Technologies
 
 Connect with me on LinkedIn
